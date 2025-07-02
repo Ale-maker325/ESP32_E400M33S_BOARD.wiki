@@ -6,13 +6,13 @@
 
 ## 📚 Содержание
 
-- 📌 [Описание пинов](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Pinout)  
+- [Описание пинов](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Pinout)  
   Распиновка ESP32, управление LoRa-модулем, подключения вентилятора, кнопок и периферии.
 
-- ⚡ [Питание и стабилизация](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Power-management)  
+- [Питание и стабилизация](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Power-management)  
   Источники питания (USB, внешний вход 9–12 В), понижающие стабилизаторы, структура питания.
 
-- 📶 [Управление мощностью передатчика](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Tx-power)  
+- [Управление мощностью передатчика](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Tx-power)  
   Работа с модулями Ebyte: настройка TXEN/RXEN, управление мощностью передачи.
 
 - 💻 Примеры прошивки *(в разработке)*  
