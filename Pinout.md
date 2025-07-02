@@ -6,11 +6,11 @@
 
 ## 🖼️ Общий вид с подписями
 
-<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/main/IMG/Screenshot_3.jpg" width="700"/>
-<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/IMG/Screenshot_3.jpg" width="700"/>
-<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/main/IMG/Screenshot_3.jpg" width="700"/>
-[[https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/blob/main/IMG/Screenshot_3.jpg]]
-[[https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/main/IMG/Screenshot_3.jpg]]
+<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/main/image/Screenshot_3.jpg" width="700"/>
+<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/image/Screenshot_3.jpg" width="700"/>
+<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/main/image/Screenshot_3.jpg" width="700"/>
+[[https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/blob/main/image/Screenshot_3.jpg]]
+[[https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/main/image/Screenshot_3.jpg]]
 
 ---
 
