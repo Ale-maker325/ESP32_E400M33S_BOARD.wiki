@@ -6,7 +6,8 @@
 
 ## 🖼️ Общий вид с подписями
 
-![Распиновка платы ESP32_E400M33S](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/raw/main/IMG/Screenshot_3.jpg)
+<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/main/IMG/Screenshot_3.jpg" width="700"/>
+
 
 ---
 
