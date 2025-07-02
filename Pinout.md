@@ -6,7 +6,7 @@
 
 ## 🖼️ Общий вид с подписями
 
-<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/master/image/Screenshot_3.jpg" width="800"/>
+<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/master/image/Screenshot_3.jpg" width="900"/>
 
 
 ---
