@@ -15,7 +15,7 @@
 - [Управление мощностью передатчика](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Tx-power)  
   Работа с модулями Ebyte: настройка TXEN/RXEN, управление мощностью передачи.
 
-- 💻 Настройка и использование  
+- 💻 [Настройка и использование](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Configure-and-use)
   Библиотеки, код на Arduino / PlatformIO, отправка и приём пакетов.
 
 - 🔧 Установка и отладка *(в разработке)*  
