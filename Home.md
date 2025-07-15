@@ -12,9 +12,6 @@
 - [Питание и стабилизация](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Power-management)  
   Источники питания (USB, внешний вход 9–12 В), понижающие стабилизаторы, структура питания.
 
-- 💻 [Управление мощностью передатчика](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Tx-power)  
-  Работа с модулями Ebyte: настройка TXEN/RXEN, управление мощностью передачи.
-
 - 🔧 [Настройка и использование](https://github.com/Ale-maker325/ESP32_E400M33S_BOARD/wiki/Configure-and-use)
 
 ---
